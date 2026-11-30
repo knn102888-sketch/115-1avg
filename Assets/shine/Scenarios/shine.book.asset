@@ -36,15 +36,8 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - Template Scenario Start
+      - Bg
+      - "\u661F\u661F"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -59,20 +52,125 @@ MonoBehaviour:
       - 
       - 
       - 
-      - Template Scenario End
+      - "\u2026."
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 3
       debugIndex: 3
       strings:
-      - EndScenario
+      - Character
+      - "\u5973"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u4E5F\u5728\u540C\u6642\u770B\u8457\u9019\u7247\u661F\u7A7A\u55CE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CharacterOff
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - ..
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - Character
+      - "\u8336"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8001\u5E2B"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - Character
+      - "\u8336"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u60F3\u8981\u653E\u81EA\u5DF1\u7684\u5716"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F46\u6211\u9084\u6C92\u756B\u5148\u4EE3\u66FF"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 121
+    textLength: 153
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 29125342b819cb043b717ec60b7b245b, type: 3}
     entityIndexTbl: 
@@ -106,9 +204,41 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5973"
+      - "\u5ABD\u5ABD"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 3
+      - 
+      - "\u5973"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u8336"
+      - "\u5973\u5152"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 3
+      - 
+      - "\u8336"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Character
     type: 1
-    textLength: 166
+    textLength: 176
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 29125342b819cb043b717ec60b7b245b, type: 3}
   - rows:
@@ -134,9 +264,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u6D77\u6D0B"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 3
+      - 
+      - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u661F\u661F"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 3
+      - 
+      - 2
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 124
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 29125342b819cb043b717ec60b7b245b, type: 3}
   - rows:
@@ -478,15 +638,8 @@ MonoBehaviour:
     - rowIndex: 1
       debugIndex: 1
       strings:
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - Template Scenario Start
+      - Bg
+      - "\u661F\u661F"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -501,19 +654,124 @@ MonoBehaviour:
       - 
       - 
       - 
-      - Template Scenario End
+      - "\u2026."
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 3
       debugIndex: 3
       strings:
-      - EndScenario
+      - Character
+      - "\u5973"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F60\u4E5F\u5728\u540C\u6642\u770B\u8457\u9019\u7247\u661F\u7A7A\u55CE"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CharacterOff
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - .
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - ..
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 7
+      debugIndex: 7
+      strings:
+      - BgOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 8
+      debugIndex: 8
+      strings:
+      - Character
+      - "\u8336"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8001\u5E2B"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 9
+      debugIndex: 9
+      strings:
+      - Character
+      - "\u8336"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u6211\u60F3\u8981\u653E\u81EA\u5DF1\u7684\u5716"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 10
+      debugIndex: 10
+      strings:
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4F46\u6211\u9084\u6C92\u756B\u5148\u4EE3\u66FF"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 121
+    textLength: 153
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 29125342b819cb043b717ec60b7b245b, type: 3}
